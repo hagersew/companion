@@ -6,7 +6,7 @@ export default defineManifest({
   version: '1.0.0',
   description: 'Highlight text on any page and get on-device AI explanations.',
   minimum_chrome_version: '138',
-  permissions: ['storage', 'languageModel'],
+  permissions: ['storage'],
   host_permissions: ['<all_urls>'],
   background: {
     service_worker: 'src/background/service-worker.ts',
